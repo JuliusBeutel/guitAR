@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 193.58 258.22">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: Novecentosanswide-Medium, 'Novecento sans wide';
+        font-size: 21.43px;
+        font-weight: 500;
+      }
+
+      .cls-2 {
+        fill: #a1d1c5;
+      }
+
+      .cls-3 {
+        fill: #8db1ff;
+      }
+
+      .cls-4 {
+        stroke-width: 5px;
+      }
+
+      .cls-4, .cls-5, .cls-6 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        stroke-width: 6px;
+      }
+
+      .cls-6 {
+        stroke-width: 3px;
+      }
+
+      .cls-7 {
+        fill: #b292ff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-5" x="3" y="27.54" width="182.79" height="227.67" rx="10" ry="10"/>
+    <line class="cls-4" x1="38.92" y1="27.54" x2="38.92" y2="255.22"/>
+    <line class="cls-4" x1="74.84" y1="27.54" x2="74.84" y2="255.22"/>
+    <line class="cls-4" x1="110.77" y1="27.54" x2="110.77" y2="255.22"/>
+    <line class="cls-4" x1="146.69" y1="27.54" x2="146.69" y2="255.22"/>
+    <line class="cls-6" x1="3" y1="77.47" x2="185.79" y2="78.02"/>
+    <line class="cls-6" x1="3" y1="120.9" x2="185.79" y2="120.9"/>
+    <line class="cls-6" x1="3" y1="162.68" x2="185.79" y2="162.68"/>
+    <line class="cls-6" x1="3" y1="206.1" x2="185.79" y2="206.1"/>
+    <circle class="cls-2" cx="110.77" cy="99.46" r="16.06"/>
+    <circle class="cls-7" cx="74.57" cy="141.79" r="16.06"/>
+    <circle class="cls-3" cx="146.69" cy="54.03" r="16.06"/>
+    <text class="cls-1" transform="translate(1.81 18.21)"><tspan x="0" y="0">X</tspan></text>
+    <text class="cls-1" transform="translate(34.57 18.21)"><tspan x="0" y="0">X</tspan></text>
+    <text class="cls-1" transform="translate(176 18.21)"><tspan x="0" y="0">O</tspan></text>
+  </g>
+</svg>

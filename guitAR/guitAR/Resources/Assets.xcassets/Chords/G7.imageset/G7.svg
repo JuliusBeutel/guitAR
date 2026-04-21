@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.79 233.67">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a1d1c5;
+      }
+
+      .cls-2 {
+        fill: #8db1ff;
+      }
+
+      .cls-3 {
+        stroke-width: 5px;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        stroke-width: 6px;
+      }
+
+      .cls-5 {
+        stroke-width: 3px;
+      }
+
+      .cls-6 {
+        fill: #b292ff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect class="cls-4" x="15.94" y="3" width="182.79" height="227.67" rx="10" ry="10"/>
+      <line class="cls-3" x1="51.86" y1="3" x2="51.86" y2="230.67"/>
+      <line class="cls-3" x1="87.78" y1="3" x2="87.78" y2="230.67"/>
+      <line class="cls-3" x1="123.7" y1="3" x2="123.7" y2="230.67"/>
+      <line class="cls-3" x1="159.62" y1="3" x2="159.62" y2="230.67"/>
+      <line class="cls-5" x1="15.94" y1="52.93" x2="198.73" y2="53.47"/>
+      <line class="cls-5" x1="15.94" y1="96.35" x2="198.73" y2="96.35"/>
+      <line class="cls-5" x1="15.94" y1="138.13" x2="198.73" y2="138.13"/>
+      <line class="cls-5" x1="15.94" y1="181.55" x2="198.73" y2="181.55"/>
+      <circle class="cls-2" cx="198.73" cy="28.78" r="16.06"/>
+      <circle class="cls-6" cx="16.06" cy="117.24" r="16.06"/>
+      <circle class="cls-1" cx="51.99" cy="74.34" r="16.06"/>
+    </g>
+  </g>
+</svg>

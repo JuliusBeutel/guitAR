@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 199.34 257.06">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-5 {
+        fill: #ffdac5;
+      }
+
+      .cls-6 {
+        fill: #a1d1c5;
+      }
+
+      .cls-7 {
+        fill: #8db1ff;
+      }
+
+      .cls-2 {
+        stroke-width: 5px;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        stroke-width: 6px;
+      }
+
+      .cls-4 {
+        stroke-width: 3px;
+      }
+
+      .cls-8 {
+        fill: #b292ff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect class="cls-3" x="5.43" y="26.39" width="182.79" height="227.67" rx="10" ry="10"/>
+      <line class="cls-2" x1="41.35" y1="26.39" x2="41.35" y2="254.06"/>
+      <line class="cls-2" x1="77.27" y1="26.39" x2="77.27" y2="254.06"/>
+      <line class="cls-2" x1="113.19" y1="26.39" x2="113.19" y2="254.06"/>
+      <line class="cls-2" x1="149.11" y1="26.38" x2="149.11" y2="254.06"/>
+      <line class="cls-4" x1="5.43" y1="76.32" x2="188.22" y2="76.86"/>
+      <line class="cls-4" x1="5.43" y1="119.74" x2="188.22" y2="119.74"/>
+      <line class="cls-4" x1="5.43" y1="161.52" x2="188.22" y2="161.52"/>
+      <line class="cls-4" x1="5.43" y1="204.94" x2="188.22" y2="204.94"/>
+      <circle class="cls-8" cx="77.27" cy="229.33" r="16.06"/>
+      <circle class="cls-6" cx="149.11" cy="183.23" r="16.06"/>
+      <g>
+        <rect class="cls-1" y="6.21" width="15.52" height="13.49"/>
+        <path d="M9.3,14.83c-1.18-1.63-1.76-2.46-1.78-2.46h-.02s-.62.84-1.82,2.51l-2.38,3.34H.43l5.72-7.78L.81,3.22h2.89l2.34,3.23c1.03,1.44,1.61,2.25,1.63,2.25h.02s.6-.84,1.56-2.27l2.25-3.21h2.83l-5.27,7.24,5.61,7.76h-2.96l-2.42-3.38Z"/>
+      </g>
+      <circle class="cls-5" cx="112.42" cy="229.33" r="16.06"/>
+      <rect class="cls-7" x="24.33" y="124.63" width="175.01" height="32" rx="16" ry="16"/>
+    </g>
+  </g>
+</svg>
